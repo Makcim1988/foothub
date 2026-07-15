@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гороскопы</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f8f9fa;
+            color: #212529;
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        header {
+            background: #343a40;
+            color: white;
+            padding: 1rem 0;
+            border-bottom: 3px solid #495057;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+        nav a {
+            color: #adb5bd;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ffffff;
+        }
+        main {
+            padding: 2rem 0;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 0.5rem;
+            color: #343a40;
+            font-size: 2.5rem;
+        }
+        .date {
+            text-align: center;
+            color: #6c757d;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        .period-links {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .period-links a {
+            color: #495057;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-size: 1.1rem;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            transition: all 0.2s;
+        }
+        .period-links a:hover {
+            background: #e9ecef;
+            color: #212529;
+        }
+        .zodiac {
+            background: white;
+            margin-bottom: 1.5rem;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .zodiac-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .zodiac-icon {
+            font-size: 2rem;
+            margin-right: 1rem;
+            color: #000000;
+        }
+        .zodiac-name {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #343a40;
+        }
+        .zodiac-dates {
+            color: #6c757d;
+            margin-left: auto;
+            font-size: 0.9rem;
+        }
+        .horoscope-text {
+            color: #495057;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+        footer {
+            background: #343a40;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        .footer-links {
+            margin-bottom: 1rem;
+        }
+        .footer-links a {
+            color: #adb5bd;
+            text-decoration: none;
+            margin: 0 0.75rem;
+            transition: color 0.2s;
+        }
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+        .copyright {
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo"><a href="#">АстроГид</a></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Гороскопы на сегодня</h1>
+        <div class="date">15 декабря 2024</div>
+        
+        <div class="period-links">
+            <a href="#today">Сегодня</a>
+            <a href="#tomorrow">Завтра</a>
+            <a href="#week">Неделя</a>
+        </div>
+
+        <div id="today">
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♈</div>
+                    <div class="zodiac-name">Овен</div>
+                    <div class="zodiac-dates">21 марта - 19 апреля</div>
+                </div>
+                <div class="horoscope-text">Энергии много - используй для новых проектов. Решительность приведет к успеху.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♉</div>
+                    <div class="zodiac-name">Телец</div>
+                    <div class="zodiac-dates">20 апреля - 20 мая</div>
+                </div>
+                <div class="horoscope-text">Гармония в отношениях и творчестве. Не торопись - все придет вовремя.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♊</div>
+                    <div class="zodiac-name">Близнецы</div>
+                    <div class="zodiac-dates">21 мая - 20 июня</div>
+                </div>
+                <div class="horoscope-text">День для переговоров и новых знакомств. Информация усваивается легко.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♋</div>
+                    <div class="zodiac-name">Рак</div>
+                    <div class="zodiac-dates">21 июня - 22 июля</div>
+                </div>
+                <div class="horoscope-text">Прислушивайся к интуиции. День для семьи и близких.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♌</div>
+                    <div class="zodiac-name">Лев</div>
+                    <div class="zodiac-dates">23 июля - 22 августа</div>
+                </div>
+                <div class="horoscope-text">Ты в центре внимания. Используй это для амбициозных планов.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♍</div>
+                    <div class="zodiac-name">Дева</div>
+                    <div class="zodiac-dates">23 августа - 22 сентября</div>
+                </div>
+                <div class="horoscope-text">День для анализа и планирования. Детали имеют значение.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♎</div>
+                    <div class="zodiac-name">Весы</div>
+                    <div class="zodiac-dates">23 сентября - 22 октября</div>
+                </div>
+                <div class="horoscope-text">День для гармонии и искусства. Стремись к балансу во всем.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♏</div>
+                    <div class="zodiac-name">Скорпион</div>
+                    <div class="zodiac-dates">23 октября - 21 ноября</div>
+                </div>
+                <div class="horoscope-text">Ты видишь суть вещей. Используй это для решения сложных задач.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♐</div>
+                    <div class="zodiac-name">Стрелец</div>
+                    <div class="zodiac-dates">22 ноября - 21 декабря</div>
+                </div>
+                <div class="horoscope-text">День для путешествий и новых открытий. Выходи за привычные рамки.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♑</div>
+                    <div class="zodiac-name">Козерог</div>
+                    <div class="zodiac-dates">22 декабря - 19 января</div>
+                </div>
+                <div class="horoscope-text">Терпение и труд принесут результаты. Двигайся уверенно к цели.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♒</div>
+                    <div class="zodiac-name">Водолей</div>
+                    <div class="zodiac-dates">20 января - 18 февраля</div>
+                </div>
+                <div class="horoscope-text">Неожиданные идеи и озарения. День для инноваций и всего необычного.</div>
+            </div>
+
+            <div class="zodiac">
+                <div class="zodiac-header">
+                    <div class="zodiac-icon">♓</div>
+                    <div class="zodiac-name">Рыбы</div>
+                    <div class="zodiac-dates">19 февраля - 20 марта</div>
+                </div>
+                <div class="horoscope-text">День для мечтаний и творчества. Доверяй своим чувствам.</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">О нас</a>
+                <a href="#">Контакты</a>
+                <a href="#">Политика конфиденциальности</a>
+            </div>
+            <div class="copyright">
+                © 2024 АстроГид. Все права защищены.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

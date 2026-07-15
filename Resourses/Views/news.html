@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewsHub - Главные новости</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #fff;
+            color: #333;
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Header */
+        header {
+            background: #1a1a1a;
+            color: white;
+            padding: 1rem 0;
+            border-bottom: 3px solid #c00;
+        }
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: white;
+        }
+        .date {
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+        nav {
+            border-top: 1px solid #444;
+            padding-top: 1rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 2rem;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #c00;
+        }
+        /* Main News */
+        .main-news {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .featured-article {
+            background: #f8f8f8;
+            padding: 2rem;
+            border-left: 4px solid #c00;
+        }
+        .featured-article h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+        }
+        .featured-article .meta {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        .featured-article p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .read-more {
+            color: #c00;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .news-sidebar h3 {
+            background: #1a1a1a;
+            color: white;
+            padding: 0.5rem 1rem;
+            margin-bottom: 1rem;
+        }
+        .sidebar-news {
+            margin-bottom: 1.5rem;
+        }
+        .sidebar-news h4 {
+            color: #c00;
+            margin-bottom: 0.5rem;
+        }
+        /* News Grid */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .news-card {
+            border: 1px solid #ddd;
+            padding: 1.5rem;
+        }
+        .news-card h3 {
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+        .news-card .meta {
+            color: #666;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+        }
+        .footer-section h4 {
+            color: #c00;
+            margin-bottom: 1rem;
+        }
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .footer-section a:hover {
+            color: white;
+        }
+        .copyright {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid #444;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">NEWSHUB</div>
+                <div class="date">Понедельник, 16 декабря 2024</div>
+            </div>
+            <nav>
+                <a href="#">Главная</a>
+                <a href="#">Политика</a>
+                <a href="#">Экономика</a>
+                <a href="#">Общество</a>
+                <a href="#">Технологии</a>
+                <a href="#">Спорт</a>
+                <a href="#">Культура</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-news">
+            <div class="featured-article">
+                <h2>Крупнейшая сделка в истории IT-индустрии: Microsoft покупает стартап за $5 млрд</h2>
+                <div class="meta">Автор: Иван Петров | 15 декабря 2024 | Технологии</div>
+                <p>Корпорация Microsoft объявила о приобретении перспективного стартапа в области искусственного интеллекта. Эксперты называют эту сделку поворотным моментом в развитии технологий машинного обучения...</p>
+                <a href="#" class="read-more">Читать полностью →</a>
+            </div>
+            
+            <div class="news-sidebar">
+                <h3>СВЕЖИЕ НОВОСТИ</h3>
+                <div class="sidebar-news">
+                    <h4>ЦБ повысил ключевую ставку</h4>
+                    <p>Центробанк принял решение о повышении ключевой ставки на 1%</p>
+                </div>
+                <div class="sidebar-news">
+                    <h4>Новый рекорд на бирже</h4>
+                    <p>Индекс Мосбиржи обновил исторический максимум</p>
+                </div>
+                <div class="sidebar-news">
+                    <h4>Изменения в ПДД</h4>
+                    <p>С 1 января вступают в силу новые правила дорожного движения</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="news-grid">
+            <div class="news-card">
+                <h3>Правительство утвердило новый бюджет</h3>
+                <div class="meta">Политика | 14 декабря</div>
+                <p>Кабмин одобрил федеральный бюджет на следующий год с увеличением расходов на социальные программы</p>
+            </div>
+            <div class="news-card">
+                <h3>Прорыв в лечении рака</h3>
+                <div class="meta">Медицина | 14 декабря</div>
+                <p>Российские ученые разработали новую методику терапии онкологических заболеваний</p>
+            </div>
+            <div class="news-card">
+                <h3>Теннис: победа россиянки</h3>
+                <div class="meta">Спорт | 13 декабря</div>
+                <p>Российская теннисистка выиграла престижный международный турнир</p>
+            </div>
+            <div class="news-card">
+                <h3>Курс рубля стабилизировался</h3>
+                <div class="meta">Экономика | 13 декабря</div>
+                <p>Национальная валюта демонстрирует устойчивость на фоне позитивной макростатистики</p>
+            </div>
+            <div class="news-card">
+                <h3>Вышел новый фильм Тарковского</h3>
+                <div class="meta">Культура | 12 декабря</div>
+                <p>Картина молодого режиссера получила приз на кинофестивале в Каннах</p>
+            </div>
+            <div class="news-card">
+                <h3>Запуск новой ракеты</h3>
+                <div class="meta">Космос | 12 декабря</div>
+                <p>Роскосмос успешно вывел на орбиту спутник дистанционного зондирования Земли</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Разделы</h4>
+                    <a href="#">Политика</a>
+                    <a href="#">Экономика</a>
+                    <a href="#">Общество</a>
+                    <a href="#">Технологии</a>
+                    <a href="#">Спорт</a>
+                </div>
+                <div class="footer-section">
+                    <h4>О нас</h4>
+                    <a href="#">Редакция</a>
+                    <a href="#">Контакты</a>
+                    <a href="#">Реклама</a>
+                    <a href="#">Вакансии</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Правовая информация</h4>
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Пользовательское соглашение</a>
+                    <a href="#">Cookie</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Подписка</h4>
+                    <a href="#">Рассылка новостей</a>
+                    <a href="#">RSS</a>
+                    <a href="#">Мобильное приложение</a>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2024 NewsHub. Все права защищены.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

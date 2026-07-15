@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Удаляем параметр i
+RewriteCond %{QUERY_STRING} (^|&)i=\d+(&|$)
+RewriteRule ^(.*)$ /$1? [R=301,L]
+
+# Все запросы перенаправляем на index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
